@@ -60,6 +60,8 @@ class PenwayE2ETest {
         shell("wm dismiss-keyguard")
         shell("settings put secure enabled_accessibility_services $SERVICE")
         shell("settings put secure accessibility_enabled 1")
+        // Pre-accept Android's one-time "Viewing full screen" tip so it can't steal focus from Screen Write.
+        shell("settings put secure immersive_mode_confirmations confirmed")
         waitFor("the accessibility service to connect", 20_000) { PenwayAccessibilityService.instance != null }
         PenwaySettings(context).prefs.edit().clear().commit()
         waitFor("the dock to show", 5_000) { onMain { service().isDockShowing } }
@@ -84,7 +86,7 @@ class PenwayE2ETest {
     fun t1_mainScreenOpens() {
         context.startActivity(Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
         waitFor("MainActivity", 10_000) { resumed() is MainActivity }
-        SystemClock.sleep(1500)
+        SystemClock.sleep(3000)
         snap("01_main_screen")
         goHome()
         snap("02_home_with_dock")
@@ -300,6 +302,11 @@ class PenwayE2ETest {
     private fun clickByDescription(desc: String) {
         waitFor("the '$desc' button", 5_000) {
             val root = ua.rootInActiveWindow ?: return@waitFor false
+            // A system tip ("Viewing full screen … Got it") may hold focus; dismiss it first.
+            root.findAccessibilityNodeInfosByText("Got it").firstOrNull()?.let {
+                it.performAction(AccessibilityNodeInfo.ACTION_CLICK)
+                return@waitFor false
+            }
             var node: AccessibilityNodeInfo? = root.findAccessibilityNodeInfosByText(desc)
                 .firstOrNull { it.contentDescription?.toString() == desc || it.text?.toString() == desc }
             while (node != null && !node.isClickable) node = node.parent
@@ -335,6 +342,9 @@ class PenwayE2ETest {
     }
 
     private fun snap(name: String) {
+        // Let pending frames reach the screen first.
+        instrumentation.waitForIdleSync()
+        SystemClock.sleep(700)
         val bmp = ua.takeScreenshot() ?: return
         val dir = File(context.getExternalFilesDir(null), "e2e").apply { mkdirs() }
         val file = File(dir, "$name.jpg")

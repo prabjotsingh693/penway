@@ -106,6 +106,12 @@ private class RadialMenuView(
 
     override fun onAttachedToWindow() {
         super.onAttachedToWindow()
+        // With system animations turned off, show the menu fully open right away.
+        if (!ValueAnimator.areAnimatorsEnabled()) {
+            progress = 1f
+            invalidate()
+            return
+        }
         ValueAnimator.ofFloat(0f, 1f).apply {
             duration = 180
             interpolator = DecelerateInterpolator(1.6f)

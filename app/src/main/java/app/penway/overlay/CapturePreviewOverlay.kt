@@ -1,5 +1,6 @@
 package app.penway.overlay
 
+import android.animation.ValueAnimator
 import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.Outline
@@ -97,7 +98,11 @@ class CapturePreviewOverlay(
     fun show() {
         wm.addView(root, params)
         showing = true
-        root.animate().alpha(1f).setDuration(150).start()
+        if (ValueAnimator.areAnimatorsEnabled()) {
+            root.animate().alpha(1f).setDuration(150).start()
+        } else {
+            root.alpha = 1f
+        }
         root.postDelayed(autoHide, 5000)
     }
 
