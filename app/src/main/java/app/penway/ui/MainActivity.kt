@@ -214,6 +214,7 @@ private fun StatusPill(on: Boolean) {
 @Composable
 private fun SectionCard(title: String, subtitle: String? = null, content: @Composable () -> Unit) {
     Card(
+        modifier = Modifier.fillMaxWidth(),
         shape = RoundedCornerShape(24.dp),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
         elevation = CardDefaults.cardElevation(defaultElevation = 0.dp),

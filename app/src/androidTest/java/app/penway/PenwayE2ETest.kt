@@ -303,15 +303,24 @@ class PenwayE2ETest {
         waitFor("the '$desc' button", 5_000) {
             val root = ua.rootInActiveWindow ?: return@waitFor false
             // A system tip ("Viewing full screen … Got it") may hold focus; dismiss it first.
-            root.findAccessibilityNodeInfosByText("Got it").firstOrNull()?.let {
+            findNode(root) { it.text?.toString() == "Got it" }?.let {
                 it.performAction(AccessibilityNodeInfo.ACTION_CLICK)
                 return@waitFor false
             }
-            var node: AccessibilityNodeInfo? = root.findAccessibilityNodeInfosByText(desc)
-                .firstOrNull { it.contentDescription?.toString() == desc || it.text?.toString() == desc }
+            // Compose nodes don't answer text searches, so walk the tree.
+            var node = findNode(root) { it.contentDescription?.toString() == desc || it.text?.toString() == desc }
             while (node != null && !node.isClickable) node = node.parent
             node?.performAction(AccessibilityNodeInfo.ACTION_CLICK) == true
         }
+    }
+
+    private fun findNode(node: AccessibilityNodeInfo, match: (AccessibilityNodeInfo) -> Boolean): AccessibilityNodeInfo? {
+        if (match(node)) return node
+        for (i in 0 until node.childCount) {
+            val child = node.getChild(i) ?: continue
+            findNode(child, match)?.let { return it }
+        }
+        return null
     }
 
     private fun penwayImageCount(): Int {
