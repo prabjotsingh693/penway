@@ -98,7 +98,8 @@ app/
 - **GitHub Actions** builds the APK on every push to `main`. Each tagged version (`v0.1.0`…) becomes a
   **GitHub Release with a signed APK attached**, so you download and install it on the tablet.
   Tip: install [Obtainium](https://github.com/ImranR98/Obtainium) on the tablet and point it at the repo to get updates automatically.
-- Signing key lives in GitHub Actions secrets, never in the repo.
+- Signing: until a real key is added as GitHub Actions secrets, CI signs with one cached debug key so updates
+  install over each other. The key never goes in the repo. See README.
 
 ## 4. One-time setup on the tablet
 

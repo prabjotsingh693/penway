@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Penway</string>
+    <string name="a11y_description">Penway adds an S Pen dock to the edge of your screen. It uses Accessibility to take screenshots and to run system actions (Back, Home, Recents, split screen) when you pick them with the pen. Penway does not read the content of your screen or what you type.</string>
+    <string name="tile_screenshot">Pen screenshot</string>
+    <string name="tile_screen_write">Screen Write</string>
+    <string name="tile_dock">Pen Dock</string>
+</resources>
