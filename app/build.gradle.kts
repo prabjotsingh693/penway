@@ -6,8 +6,8 @@ plugins {
 
 // CI supplies a monotonically increasing run number so every build installs over the last one.
 val ciRunNumber = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1
-val refName = System.getenv("GITHUB_REF_NAME").orEmpty()
-val appVersionName = if (refName.startsWith("v")) refName.removePrefix("v") else "0.1.0-dev.$ciRunNumber"
+// The release version lives in the VERSION file at the repo root. Bumping it on main publishes a release.
+val appVersionName = rootProject.file("VERSION").readText().trim()
 
 // Release signing: use a real key when the CI secrets are present, otherwise the (cached) debug key.
 val releaseKeystore = System.getenv("PENWAY_KEYSTORE_FILE")?.let { file(it) }?.takeIf { it.exists() }

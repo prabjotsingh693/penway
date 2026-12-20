@@ -24,11 +24,9 @@ See [PLAN.md](PLAN.md) for the full feature plan and roadmap.
 
 ## Build
 
-GitHub Actions builds the APK on every push to `main`; download it from the run's artifacts. Pushing a `v*` tag publishes a GitHub Release with the APK attached.
+GitHub Actions builds the APK on every push to `main` (download it from the run's artifacts) and runs the end-to-end suite on an Android 14 tablet emulator.
 
-```bash
-git tag v0.1.0 && git push origin v0.1.0
-```
+To release: bump the number in `VERSION` and update `RELEASE_NOTES.md`, then push to `main`. CI creates the `vX.Y.Z` tag and a GitHub Release with the APK attached.
 
 Locally: `./gradlew assembleRelease` (JDK 17 and the Android SDK are required).
 
