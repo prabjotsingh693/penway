@@ -1,0 +1,46 @@
+INFO: Constructing runner from config.
+INFO: Configuring Android Instrumentation driver: android_instrumentation_runtime {
+  instrumentation_info {
+    app_package: "app.penway"
+    test_package: "app.penway.test"
+    test_runner_class: "androidx.test.runner.AndroidJUnitRunner"
+  }
+  instrumentation_args {
+    args_map {
+      key: "additionalTestOutputDir"
+      value: "/sdcard/Android/media/app.penway/additional_test_output"
+    }
+  }
+}
+am_instrument_timeout: 31536000
+
+INFO: Configuring AndroidTestApkInstallerPlugin: apks_to_install {
+  apk_paths: "/home/runner/work/penway/penway/app/build/outputs/apk/debug/app-debug.apk"
+  install_options {
+  }
+  uninstall_after_test: true
+}
+apks_to_install {
+  apk_paths: "/home/runner/work/penway/penway/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk"
+  install_options {
+  }
+  uninstall_after_test: true
+}
+
+INFO: No installables found in test fixture. Nothing to install.
+INFO: Installing [/home/runner/work/penway/penway/app/build/outputs/apk/debug/app-debug.apk] on device emulator-5554.
+INFO: Installing [/home/runner/work/penway/penway/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk] on device emulator-5554.
+INFO: Start logcat streaming.
+INFO: Running Android Instrumentation driver.
+INFO: Copying files from device to host: /sdcard/Android/media/app.penway/additional_test_output to /home/runner/work/penway/penway/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 14
+INFO: Stop logcat streaming.
+INFO: Uninstalling app.penway for device emulator-5554.
+INFO: Uninstalling app.penway.test for device emulator-5554.
+INFO: Execute app.penway.PenwayE2ETest.t1_mainScreenOpens: PASSED
+INFO: Execute app.penway.PenwayE2ETest.t2_hoverOnDockOpensMenu_tapOutsideCloses: PASSED
+INFO: Execute app.penway.PenwayE2ETest.t3_menuScreenshotSavesAndShowsPreview: PASSED
+INFO: Execute app.penway.PenwayE2ETest.t4_sideButtonOnDockTakesScreenshot: PASSED
+INFO: Execute app.penway.PenwayE2ETest.t5_screenWrite_drawPenOnly_eraseWithButton_undo_save: PASSED
+INFO: Execute app.penway.PenwayE2ETest.t6_quickSettingsPathTakesScreenshot: PASSED
+INFO: Execute app.penway.PenwayE2ETest.t7_settingsApplyLive_leftDock_toggle: PASSED
+INFO: Execute app.penway.PenwayE2ETest.t8_backActionFromMenu: PASSED

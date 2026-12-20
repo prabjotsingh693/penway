@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="app.penway.PenwayE2ETest" tests="8" failures="0" errors="0" skipped="0" time="70.305" timestamp="2026-12-20T21:29:22" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 14" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="t1_mainScreenOpens" classname="app.penway.PenwayE2ETest" time="9.136" />
+  <testcase name="t2_hoverOnDockOpensMenu_tapOutsideCloses" classname="app.penway.PenwayE2ETest" time="3.832" />
+  <testcase name="t3_menuScreenshotSavesAndShowsPreview" classname="app.penway.PenwayE2ETest" time="8.345" />
+  <testcase name="t4_sideButtonOnDockTakesScreenshot" classname="app.penway.PenwayE2ETest" time="10.879" />
+  <testcase name="t5_screenWrite_drawPenOnly_eraseWithButton_undo_save" classname="app.penway.PenwayE2ETest" time="20.101" />
+  <testcase name="t6_quickSettingsPathTakesScreenshot" classname="app.penway.PenwayE2ETest" time="6.236" />
+  <testcase name="t7_settingsApplyLive_leftDock_toggle" classname="app.penway.PenwayE2ETest" time="4.629" />
+  <testcase name="t8_backActionFromMenu" classname="app.penway.PenwayE2ETest" time="3.972" />
+</testsuite>

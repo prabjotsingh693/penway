@@ -1,0 +1,600 @@
+12-20 21:28:30.568 E/BistoWorker( 1719): Couldn't get logged in Google account.
+12-20 21:28:30.687 E/HwDetectorWithState( 1638): a: 3
+12-20 21:28:30.963 E/ModelDnldProcssHelpr( 1719): pending download info for pending_hotword_model_download_info is null
+12-20 21:28:30.964 E/ModelDnldProcssHelpr( 1719): pending download info for pending_xgoogle_hotword_model_download_info is null
+12-20 21:28:30.966 E/DownloadManagerWrapper( 1719): Can't find downloadId=4
+12-20 21:28:31.268 E/ModelDnldProcssHelpr( 1719): pending download info for pending_hotword_model_download_info is null
+12-20 21:28:31.269 E/ModelDnldProcssHelpr( 1719): pending download info for pending_xgoogle_hotword_model_download_info is null
+12-20 21:28:31.274 E/DownloadManagerWrapper( 1719): Can't find downloadId=3
+12-20 21:28:31.322 E/MDDMetricsProcessor( 1538): MDDMetricsProcessor.processDownloadSuccess():87 nebulae-lc-artifacts is not requested
+12-20 21:28:31.715 E/GmsConnectionFactory( 1426): UID for network attribution might be misset for tag 805307399 [CONTEXT service_id=39 ]
+12-20 21:28:31.715 E/GmsConnectionFactory( 1426): dhwp: FULL
+12-20 21:28:31.715 E/GmsConnectionFactory( 1426): 	at d.N(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:28:31.715 E/GmsConnectionFactory( 1426): 	at aobf.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-20 21:28:31.715 E/GmsConnectionFactory( 1426): 	at aqzt.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-20 21:28:31.715 E/GmsConnectionFactory( 1426): 	at aqzk.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-20 21:28:31.715 E/GmsConnectionFactory( 1426): 	at aqzp.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:28:31.715 E/GmsConnectionFactory( 1426): 	at aqzk.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-20 21:28:31.715 E/GmsConnectionFactory( 1426): 	at aqzk.execute(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-20 21:28:31.715 E/GmsConnectionFactory( 1426): 	at aqzk.execute(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-20 21:28:31.715 E/GmsConnectionFactory( 1426): 	at apiy.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):51)
+12-20 21:28:31.715 E/GmsConnectionFactory( 1426): 	at apit.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-20 21:28:31.715 E/GmsConnectionFactory( 1426): 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-20 21:28:31.715 E/GmsConnectionFactory( 1426): 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-20 21:28:31.715 E/GmsConnectionFactory( 1426): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 21:28:31.715 E/GmsConnectionFactory( 1426): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 21:28:31.715 E/GmsConnectionFactory( 1426): 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:28:31.715 E/GmsConnectionFactory( 1426): 	at java.lang.Thread.run(Thread.java:1012)
+12-20 21:28:32.402 E/android.webview( 4934): Not starting debugger since process cannot load the jdwp agent.
+12-20 21:28:32.915 I/TestRunner( 4508): finished: t3_menuScreenshotSavesAndShowsPreview(app.penway.PenwayE2ETest)
+12-20 21:28:32.916 I/TestRunner( 4508): started: t4_sideButtonOnDockTakesScreenshot(app.penway.PenwayE2ETest)
+12-20 21:28:34.771 I/AppsFilter(  521): interaction: PackageSetting{688d5dc app.penway/10192} -> PackageSetting{780a58d com.google.android.settings.intelligence/10118} BLOCKED
+12-20 21:28:34.771 I/AppsFilter(  521): interaction: PackageSetting{1fc6792 app.penway.test/10193} -> PackageSetting{780a58d com.google.android.settings.intelligence/10118} BLOCKED
+12-20 21:28:34.777 E/ActivityManager(  521): Unable to freeze binder for 4308: -11
+12-20 21:28:34.798 I/app.penway( 4508): NativeAlloc concurrent copying GC freed 4186(385KB) AllocSpace objects, 16(320KB) LOS objects, 49% free, 4798KB/9597KB, paused 3.536ms,7us total 180.684ms
+12-20 21:28:35.108 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-20 21:28:35.109 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-20 21:28:35.421 I/app.penway( 4508): NativeAlloc concurrent copying GC freed 2615(174KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 4721KB/9442KB, paused 13us,8us total 255.959ms
+12-20 21:28:35.824 E/gs.intelligence( 5013): Not starting debugger since process cannot load the jdwp agent.
+12-20 21:28:38.227 E/bwfc    ( 1426): Phenotype API error. Event # edax@84b7dfb2, EventCode: 5 [CONTEXT service_id=51 ]
+12-20 21:28:38.227 E/bwfc    ( 1426): bwdx: 29501: Stale snapshot for com.google.android.googlequicksearchbox(change count changed - expected 4  but was 3)
+12-20 21:28:38.227 E/bwfc    ( 1426): 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-20 21:28:38.227 E/bwfc    ( 1426): 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:28:38.227 E/bwfc    ( 1426): 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-20 21:28:38.227 E/bwfc    ( 1426): 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:28:38.227 E/bwfc    ( 1426): 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-20 21:28:38.227 E/bwfc    ( 1426): 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-20 21:28:38.227 E/bwfc    ( 1426): 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:28:38.227 E/bwfc    ( 1426): 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-20 21:28:38.227 E/bwfc    ( 1426): 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-20 21:28:38.227 E/bwfc    ( 1426): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 21:28:38.227 E/bwfc    ( 1426): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 21:28:38.227 E/bwfc    ( 1426): 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:28:38.227 E/bwfc    ( 1426): 	at java.lang.Thread.run(Thread.java:1012)
+12-20 21:28:38.229 E/A       ( 1719): Failed to commit flags to Phenotype. Stale snapshot for com.google.android.googlequicksearchbox(change count changed - expected 4  but was 3) (29501)
+12-20 21:28:39.009 E/PhenotypeModule( 1538): PhenotypeModule.handlePhenotypeConfigurationUpdates():268 Get empty configurations.
+12-20 21:28:40.092 E/NanoAppLogging( 1426): Failed to begin contexthub communication
+12-20 21:28:41.886 E/A       ( 1719): onError
+12-20 21:28:41.886 E/A       ( 1719): com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
+12-20 21:28:41.886 E/A       ( 1719): 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:3)
+12-20 21:28:41.886 E/A       ( 1719): 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-20 21:28:41.886 E/A       ( 1719): 	at com.google.cd.g.a.f.e(PG:2)
+12-20 21:28:41.886 E/A       ( 1719): 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-20 21:28:41.886 E/A       ( 1719): 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-20 21:28:41.886 E/A       ( 1719): 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-20 21:28:41.886 E/A       ( 1719): 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-20 21:28:41.886 E/A       ( 1719): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-20 21:28:41.886 E/A       ( 1719): 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-20 21:28:41.886 E/A       ( 1719): 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-20 21:28:41.886 E/A       ( 1719): 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-20 21:28:41.886 E/A       ( 1719): 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-20 21:28:41.886 E/A       ( 1719): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 21:28:41.886 E/A       ( 1719): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 21:28:41.886 E/A       ( 1719): 	at java.lang.Thread.run(Thread.java:1012)
+12-20 21:28:41.886 E/A       ( 1719): 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-20 21:28:41.886 E/A       ( 1719): Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
+12-20 21:28:41.886 E/A       ( 1719): 	... 15 more
+12-20 21:28:41.886 E/A       ( 1719): Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
+12-20 21:28:41.886 E/A       ( 1719): 	at com.google.android.apps.gsa.assistant.shared.n.h.a(PG:5)
+12-20 21:28:41.886 E/A       ( 1719): 	at com.google.android.apps.gsa.s3.producers.j.hE(PG:2)
+12-20 21:28:41.886 E/A       ( 1719): 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:16)
+12-20 21:28:41.886 E/A       ( 1719): 	... 12 more
+12-20 21:28:42.109 E/Widget.RecentlyPlayed( 1694): Filling bundle but recently played items are EMPTY.
+12-20 21:28:43.820 I/TestRunner( 4508): finished: t4_sideButtonOnDockTakesScreenshot(app.penway.PenwayE2ETest)
+12-20 21:28:43.825 I/TestRunner( 4508): started: t5_screenWrite_drawPenOnly_eraseWithButton_undo_save(app.penway.PenwayE2ETest)
+12-20 21:28:44.189 E/PhenotypeFlagCommitter( 1426): Retrieving snapshot for com.google.android.gms.icing.mdh failed
+12-20 21:28:44.189 E/PhenotypeFlagCommitter( 1426): java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-20 21:28:44.189 E/PhenotypeFlagCommitter( 1426): 	at cfsz.o(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-20 21:28:44.189 E/PhenotypeFlagCommitter( 1426): 	at bwch.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:28:44.189 E/PhenotypeFlagCommitter( 1426): 	at bwch.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:28:44.189 E/PhenotypeFlagCommitter( 1426): 	at bwch.k(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:28:44.189 E/PhenotypeFlagCommitter( 1426): 	at bwch.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-20 21:28:44.189 E/PhenotypeFlagCommitter( 1426): 	at bwch.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:28:44.189 E/PhenotypeFlagCommitter( 1426): 	at abfh.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):12)
+12-20 21:28:44.189 E/PhenotypeFlagCommitter( 1426): 	at com.google.android.gms.common.config.PhenotypeUpdateOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):15)
+12-20 21:28:44.189 E/PhenotypeFlagCommitter( 1426): 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:28:44.189 E/PhenotypeFlagCommitter( 1426): 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-20 21:28:44.189 E/PhenotypeFlagCommitter( 1426): 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-20 21:28:44.189 E/PhenotypeFlagCommitter( 1426): 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-20 21:28:44.189 E/PhenotypeFlagCommitter( 1426): 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:28:44.189 E/PhenotypeFlagCommitter( 1426): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 21:28:44.189 E/PhenotypeFlagCommitter( 1426): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 21:28:44.189 E/PhenotypeFlagCommitter( 1426): 	at java.lang.Thread.run(Thread.java:1012)
+12-20 21:28:44.194 E/PhenotypeFlagCommitter( 1470): Retrieving snapshot for com.google.android.gms.people failed
+12-20 21:28:44.194 E/PhenotypeFlagCommitter( 1470): java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-20 21:28:44.194 E/PhenotypeFlagCommitter( 1470): 	at cfsz.o(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-20 21:28:44.194 E/PhenotypeFlagCommitter( 1470): 	at bwch.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:28:44.194 E/PhenotypeFlagCommitter( 1470): 	at bwch.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:28:44.194 E/PhenotypeFlagCommitter( 1470): 	at bwch.k(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:28:44.194 E/PhenotypeFlagCommitter( 1470): 	at bwch.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-20 21:28:44.194 E/PhenotypeFlagCommitter( 1470): 	at bwch.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:28:44.194 E/PhenotypeFlagCommitter( 1470): 	at buqd.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-20 21:28:44.194 E/PhenotypeFlagCommitter( 1470): 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:28:44.194 E/PhenotypeFlagCommitter( 1470): 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-20 21:28:44.194 E/PhenotypeFlagCommitter( 1470): 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-20 21:28:44.194 E/PhenotypeFlagCommitter( 1470): 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-20 21:28:44.194 E/PhenotypeFlagCommitter( 1470): 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:28:44.194 E/PhenotypeFlagCommitter( 1470): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 21:28:44.194 E/PhenotypeFlagCommitter( 1470): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 21:28:44.194 E/PhenotypeFlagCommitter( 1470): 	at java.lang.Thread.run(Thread.java:1012)
+12-20 21:28:44.386 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-20 21:28:44.389 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-20 21:28:45.734 E/PhenotypeModule( 1538): PhenotypeModule.handlePhenotypeConfigurationUpdates():268 Get empty configurations.
+12-20 21:28:45.951 V/SplashScreenExceptionList(  521): SplashScreen checking exception for package app.penway (target sdk:35) -> false
+12-20 21:28:45.954 I/ActivityTaskManager(  521): START u0 {flg=0x10008000 cmp=app.penway/.capture.ScreenWriteActivity} with LAUNCH_SINGLE_TASK from uid 10192 (BAL_ALLOW_PERMISSION) result code=0
+12-20 21:28:45.962 V/WindowManagerShell(  839): Transition requested: android.os.BinderProxy@cfbb804 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10808000 cmp=app.penway/.capture.ScreenWriteActivity } baseActivity=ComponentInfo{app.penway/app.penway.capture.ScreenWriteActivity} topActivity=ComponentInfo{app.penway/app.penway.capture.ScreenWriteActivity} origActivity=null realActivity=ComponentInfo{app.penway/app.penway.capture.ScreenWriteActivity} numActivities=1 lastActiveTime=105714 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@56c1ed} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{e54f822 app.penway.capture.ScreenWriteActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-20 21:28:46.054 D/CoreBackPreview(  521): Window{652aa36 u0 Splash Screen app.penway}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d3255d3, mPriority=0, mIsAnimationCallback=false}
+12-20 21:28:46.246 V/WindowManager(  521): Sent Transition #13 createdAt=12-20 21:28:45.936 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10808000 cmp=app.penway/.capture.ScreenWriteActivity } baseActivity=ComponentInfo{app.penway/app.penway.capture.ScreenWriteActivity} topActivity=ComponentInfo{app.penway/app.penway.capture.ScreenWriteActivity} origActivity=null realActivity=ComponentInfo{app.penway/app.penway.capture.ScreenWriteActivity} numActivities=1 lastActiveTime=105714 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{3497beb Task{f9695ba #9 type=standard A=10192:app.penway.screenwrite}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{ccd8d48 app.penway.capture.ScreenWriteActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-20 21:28:46.247 V/WindowManager(  521):     info={id=13 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{3497beb Task{f9695ba #9 type=standard A=10192:app.penway.screenwrite}}} m=OPEN f=NONE leash=Surface(name=Task=9)/@0x928322e sb=Rect(0, 0 - 2560, 1800) eb=Rect(0, 0 - 2560, 1800) d=0},{WCT{RemoteToken{7b9106f Task{941d08d #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xbe96e7a sb=Rect(0, 0 - 2560, 1800) eb=Rect(0, 0 - 2560, 1800) d=0}]}
+12-20 21:28:46.263 D/LifecycleMonitor( 4508): Lifecycle status change: app.penway.capture.ScreenWriteActivity@9427d93 in: PRE_ON_CREATE
+12-20 21:28:46.385 D/LifecycleMonitor( 4508): Lifecycle status change: app.penway.capture.ScreenWriteActivity@9427d93 in: CREATED
+12-20 21:28:46.387 D/LifecycleMonitor( 4508): Lifecycle status change: app.penway.capture.ScreenWriteActivity@9427d93 in: STARTED
+12-20 21:28:46.391 D/LifecycleMonitor( 4508): Lifecycle status change: app.penway.capture.ScreenWriteActivity@9427d93 in: RESUMED
+12-20 21:28:46.576 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-20 21:28:46.598 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-20 21:28:46.957 D/CoreBackPreview(  521): Window{8d4d111 u0 app.penway/app.penway.capture.ScreenWriteActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@7b1e5e9, mPriority=0, mIsAnimationCallback=false}
+12-20 21:28:47.871 W/ziparchive(  521): Unable to open '/data/app/~~HKRocRVbY0SVgxvSQcAjFg==/app.penway-OkdqLaUbcIJfbsubUZCCGg==/base.dm': No such file or directory
+12-20 21:28:47.871 I/ActivityTaskManager(  521): Displayed app.penway/.capture.ScreenWriteActivity for user 0: +1s935ms
+12-20 21:28:47.938 D/CoreBackPreview(  521): Window{652aa36 u0 Splash Screen app.penway EXITING}: Setting back callback null
+12-20 21:28:47.993 W/InputManager-JNI(  521): Input channel object '652aa36 Splash Screen app.penway (client)' was disposed without first being removed with the input manager!
+12-20 21:28:48.183 I/ImeTracker(  521): app.penway:d15a1be1: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-20 21:28:48.183 I/ImeTracker(  521): app.penway:d15a1be1: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-20 21:28:48.188 I/GoogleInputMethodService( 1538): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.penway fieldId=0 fieldName=null extras=null}, false)
+12-20 21:28:48.417 E/MDD     ( 1470): FileGroupManager: Trying to add expired group enpromo-state-config.
+12-20 21:28:48.883 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-20 21:28:48.919 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-20 21:28:49.856 E/Pay     ( 1470): [Migration operation] Active tapandpay account not found! [CONTEXT service_id=198 ]
+12-20 21:28:50.606 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-20 21:28:50.707 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-20 21:28:51.633 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-20 21:28:51.634 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-20 21:28:53.440 I/AppsFilter(  521): interaction: PackageSetting{688d5dc app.penway/10192} -> PackageSetting{707e68e com.google.android.contacts/10154} BLOCKED
+12-20 21:28:53.441 I/AppsFilter(  521): interaction: PackageSetting{1fc6792 app.penway.test/10193} -> PackageSetting{707e68e com.google.android.contacts/10154} BLOCKED
+12-20 21:28:53.809 E/TipSharedPrefManager( 1719): invalid tip 40070019: tip does not need conditions checked only once
+12-20 21:28:53.810 E/TipSharedPrefManager( 1719): invalid tip 40070055: tip does not need conditions checked only once
+12-20 21:28:53.814 E/TipSharedPrefManager( 1719): invalid tip 40070197: tip does not need conditions checked only once
+12-20 21:28:53.817 E/TipSharedPrefManager( 1719): invalid tip 40070251: tip does not need conditions checked only once
+12-20 21:28:53.879 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-20 21:28:53.892 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-20 21:28:53.987 E/system_server(  521): No package ID 7f found for resource ID 0x7f080107.
+12-20 21:28:53.987 E/system_server(  521): No package ID 7f found for resource ID 0x7f150560.
+12-20 21:28:54.540 E/SingleDataFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:54.715 E/PCP.BackgroundTask( 1719): Missing PCP TNG entry point binding, or zero state response to PCP is not enabled.
+12-20 21:28:54.798 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-20 21:28:54.802 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-20 21:28:54.830 E/SingleDataFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:54.857 I/AppsFilter(  521): interaction: PackageSetting{688d5dc app.penway/10192} -> PackageSetting{5839a9 com.google.android.googlequicksearchbox/10132} BLOCKED
+12-20 21:28:54.857 I/AppsFilter(  521): interaction: PackageSetting{1fc6792 app.penway.test/10193} -> PackageSetting{5839a9 com.google.android.googlequicksearchbox/10132} BLOCKED
+12-20 21:28:55.073 E/SingleDataFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.285 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.285 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.285 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.285 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.285 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.285 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.285 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.285 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.286 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.286 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.286 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.286 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.286 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.286 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.286 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.296 E/A       ( 1719): unrecognized content type: text/html; charset=UTF-8
+12-20 21:28:55.299 E/d       ( 1719): RuntimeException while executing runnable cb{com.google.apps.tiktok.tracing.ej@33eef67} with executor MoreExecutors.directExecutor()
+12-20 21:28:55.299 E/d       ( 1719): java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-20 21:28:55.299 E/d       ( 1719): 	at com.google.android.libraries.mdi.download.h.bq.gH(PG:2)
+12-20 21:28:55.299 E/d       ( 1719): 	at com.google.apps.tiktok.tracing.ej.gH(PG:2)
+12-20 21:28:55.299 E/d       ( 1719): 	at com.google.common.util.concurrent.cb.run(PG:7)
+12-20 21:28:55.299 E/d       ( 1719): 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-20 21:28:55.299 E/d       ( 1719): 	at com.google.common.util.concurrent.d.i(PG:1)
+12-20 21:28:55.299 E/d       ( 1719): 	at com.google.common.util.concurrent.d.iq(PG:5)
+12-20 21:28:55.299 E/d       ( 1719): 	at com.google.common.util.concurrent.ci.t(PG:1)
+12-20 21:28:55.299 E/d       ( 1719): 	at com.google.android.libraries.mdi.download.h.bu.b(PG:26)
+12-20 21:28:55.299 E/d       ( 1719): 	at com.google.android.libraries.mdi.download.gs.p(PG:3)
+12-20 21:28:55.299 E/d       ( 1719): 	at com.google.android.libraries.mdi.download.gs.g(PG:4)
+12-20 21:28:55.299 E/d       ( 1719): 	at com.google.android.apps.gsa.staticplugins.bw.a.a(PG:1)
+12-20 21:28:55.299 E/d       ( 1719): 	at com.google.android.libraries.gsa.k.a.i.apply(PG:2)
+12-20 21:28:55.299 E/d       ( 1719): 	at com.google.common.util.concurrent.h.e(PG:2)
+12-20 21:28:55.299 E/d       ( 1719): 	at com.google.common.util.concurrent.j.run(PG:9)
+12-20 21:28:55.299 E/d       ( 1719): 	at com.google.android.libraries.i.ae.run(PG:1)
+12-20 21:28:55.299 E/d       ( 1719): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 21:28:55.299 E/d       ( 1719): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 21:28:55.299 E/d       ( 1719): 	at com.google.android.libraries.i.i.run(PG:2)
+12-20 21:28:55.299 E/d       ( 1719): 	at com.google.android.libraries.i.p.run(PG:4)
+12-20 21:28:55.299 E/d       ( 1719): 	at java.lang.Thread.run(Thread.java:1012)
+12-20 21:28:55.300 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.300 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.300 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.307 E/d       ( 1719): RuntimeException while executing runnable cb{com.google.apps.tiktok.tracing.ej@1de3dbd} with executor MoreExecutors.directExecutor()
+12-20 21:28:55.307 E/d       ( 1719): java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-20 21:28:55.307 E/d       ( 1719): 	at com.google.android.libraries.mdi.download.h.bq.gH(PG:2)
+12-20 21:28:55.307 E/d       ( 1719): 	at com.google.apps.tiktok.tracing.ej.gH(PG:2)
+12-20 21:28:55.307 E/d       ( 1719): 	at com.google.common.util.concurrent.cb.run(PG:7)
+12-20 21:28:55.307 E/d       ( 1719): 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-20 21:28:55.307 E/d       ( 1719): 	at com.google.common.util.concurrent.d.i(PG:1)
+12-20 21:28:55.307 E/d       ( 1719): 	at com.google.common.util.concurrent.d.iq(PG:5)
+12-20 21:28:55.307 E/d       ( 1719): 	at com.google.common.util.concurrent.ci.t(PG:1)
+12-20 21:28:55.307 E/d       ( 1719): 	at com.google.android.libraries.mdi.download.h.bu.b(PG:26)
+12-20 21:28:55.307 E/d       ( 1719): 	at com.google.android.libraries.mdi.download.gs.p(PG:3)
+12-20 21:28:55.307 E/d       ( 1719): 	at com.google.android.libraries.mdi.download.gs.s(PG:1)
+12-20 21:28:55.307 E/d       ( 1719): 	at com.google.android.libraries.mdi.download.gs.g(PG:3)
+12-20 21:28:55.307 E/d       ( 1719): 	at com.google.android.apps.gsa.staticplugins.bw.a.a(PG:1)
+12-20 21:28:55.307 E/d       ( 1719): 	at com.google.android.libraries.gsa.k.a.i.apply(PG:2)
+12-20 21:28:55.307 E/d       ( 1719): 	at com.google.common.util.concurrent.h.e(PG:2)
+12-20 21:28:55.307 E/d       ( 1719): 	at com.google.common.util.concurrent.j.run(PG:9)
+12-20 21:28:55.307 E/d       ( 1719): 	at com.google.android.libraries.i.ae.run(PG:1)
+12-20 21:28:55.307 E/d       ( 1719): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 21:28:55.307 E/d       ( 1719): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 21:28:55.307 E/d       ( 1719): 	at com.google.android.libraries.i.i.run(PG:2)
+12-20 21:28:55.307 E/d       ( 1719): 	at com.google.android.libraries.i.p.run(PG:4)
+12-20 21:28:55.307 E/d       ( 1719): 	at java.lang.Thread.run(Thread.java:1012)
+12-20 21:28:55.325 E/d       ( 1719): RuntimeException while executing runnable cb{com.google.apps.tiktok.tracing.ej@4c11b03} with executor MoreExecutors.directExecutor()
+12-20 21:28:55.325 E/d       ( 1719): java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-20 21:28:55.325 E/d       ( 1719): 	at com.google.android.libraries.mdi.download.h.bq.gH(PG:2)
+12-20 21:28:55.325 E/d       ( 1719): 	at com.google.apps.tiktok.tracing.ej.gH(PG:2)
+12-20 21:28:55.325 E/d       ( 1719): 	at com.google.common.util.concurrent.cb.run(PG:7)
+12-20 21:28:55.325 E/d       ( 1719): 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-20 21:28:55.325 E/d       ( 1719): 	at com.google.common.util.concurrent.d.i(PG:1)
+12-20 21:28:55.325 E/d       ( 1719): 	at com.google.common.util.concurrent.d.iq(PG:5)
+12-20 21:28:55.325 E/d       ( 1719): 	at com.google.common.util.concurrent.ci.t(PG:1)
+12-20 21:28:55.325 E/d       ( 1719): 	at com.google.android.libraries.mdi.download.h.bu.b(PG:26)
+12-20 21:28:55.325 E/d       ( 1719): 	at com.google.android.libraries.mdi.download.gs.p(PG:3)
+12-20 21:28:55.325 E/d       ( 1719): 	at com.google.android.libraries.mdi.download.gs.s(PG:1)
+12-20 21:28:55.325 E/d       ( 1719): 	at com.google.android.libraries.mdi.download.gs.g(PG:2)
+12-20 21:28:55.325 E/d       ( 1719): 	at com.google.android.apps.gsa.staticplugins.bw.a.a(PG:1)
+12-20 21:28:55.325 E/d       ( 1719): 	at com.google.android.libraries.gsa.k.a.i.apply(PG:2)
+12-20 21:28:55.325 E/d       ( 1719): 	at com.google.common.util.concurrent.h.e(PG:2)
+12-20 21:28:55.325 E/d       ( 1719): 	at com.google.common.util.concurrent.j.run(PG:9)
+12-20 21:28:55.325 E/d       ( 1719): 	at com.google.android.libraries.i.ae.run(PG:1)
+12-20 21:28:55.325 E/d       ( 1719): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 21:28:55.325 E/d       ( 1719): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 21:28:55.325 E/d       ( 1719): 	at com.google.android.libraries.i.i.run(PG:2)
+12-20 21:28:55.325 E/d       ( 1719): 	at com.google.android.libraries.i.p.run(PG:4)
+12-20 21:28:55.325 E/d       ( 1719): 	at java.lang.Thread.run(Thread.java:1012)
+12-20 21:28:55.325 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.325 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.325 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.403 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.403 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.403 E/PhFileGroupPop( 1719): Failed to add file group 
+12-20 21:28:55.659 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-20 21:28:55.667 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-20 21:28:58.858 E/Pay     ( 1470): [SeTosMigration] payCapabilities gating flag: enabled [CONTEXT service_id=198 ]
+12-20 21:28:58.887 E/Pay     ( 1470): [SeTosMigration] payCapabilities RoW use_wallet: true, use_wallet_jp: false [CONTEXT service_id=198 ]
+12-20 21:28:59.393 E/DowngradeHelper( 1470): isModuleDowngradeRequired false
+12-20 21:28:59.521 E/.gms.persistent( 5291): Not starting debugger since process cannot load the jdwp agent.
+12-20 21:28:59.645 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-20 21:28:59.652 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-20 21:28:59.791 E/PackageManager(  521): Optimistic bind failed.
+12-20 21:28:59.791 E/PackageManager(  521): java.util.concurrent.TimeoutException: [Optimistic Bind] Didn't bind to resolver in time!
+12-20 21:28:59.791 E/PackageManager(  521): 	at com.android.server.pm.InstantAppResolverConnection.waitForBindLocked(InstantAppResolverConnection.java:160)
+12-20 21:28:59.791 E/PackageManager(  521): 	at com.android.server.pm.InstantAppResolverConnection.bind(InstantAppResolverConnection.java:225)
+12-20 21:28:59.791 E/PackageManager(  521): 	at com.android.server.pm.InstantAppResolverConnection.lambda$optimisticBind$0(InstantAppResolverConnection.java:255)
+12-20 21:28:59.791 E/PackageManager(  521): 	at com.android.server.pm.InstantAppResolverConnection.$r8$lambda$kGQeuNdbvFwGn-CghEuSr5znX00(InstantAppResolverConnection.java:0)
+12-20 21:28:59.791 E/PackageManager(  521): 	at com.android.server.pm.InstantAppResolverConnection$$ExternalSyntheticLambda0.run(R8$$SyntheticClass:0)
+12-20 21:28:59.791 E/PackageManager(  521): 	at android.os.Handler.handleCallback(Handler.java:958)
+12-20 21:28:59.791 E/PackageManager(  521): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-20 21:28:59.791 E/PackageManager(  521): 	at android.os.Looper.loopOnce(Looper.java:205)
+12-20 21:28:59.791 E/PackageManager(  521): 	at android.os.Looper.loop(Looper.java:294)
+12-20 21:28:59.791 E/PackageManager(  521): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-20 21:29:00.148 E/GCM     ( 5291): Compat called without init
+12-20 21:29:00.169 E/gle.android.gms( 5332): Not starting debugger since process cannot load the jdwp agent.
+12-20 21:29:00.421 E/NanoAppLogging( 5291): Failed to begin contexthub communication
+12-20 21:29:00.584 E/PhenotypeRegOp( 5332): Attempting to overwrite config package for com.google.android.gms.games [CONTEXT service_id=231 ]
+12-20 21:29:00.585 E/PhenotypeRegOp( 5332): Attempting to overwrite config package for com.google.android.gms.maps#com.google.android.gms [CONTEXT service_id=231 ]
+12-20 21:29:00.585 E/PhenotypeRegOp( 5332): Attempting to overwrite config package for com.google.android.gms.cast [CONTEXT service_id=231 ]
+12-20 21:29:00.585 E/PhenotypeRegOp( 5332): Attempting to overwrite config package for com.google.android.gms.mobile_data_plan [CONTEXT service_id=231 ]
+12-20 21:29:00.589 E/PhenotypeRegOp( 5332): Attempting to overwrite config package for com.google.android.gms.udc [CONTEXT service_id=231 ]
+12-20 21:29:00.813 E/BpfHandler(  338): Unsupported protocol: 1
+12-20 21:29:01.065 E/bwfc    ( 5291): Phenotype API error. Event # edax@9ea4c3e0, EventCode: 5 [CONTEXT service_id=51 ]
+12-20 21:29:01.065 E/bwfc    ( 5291): bwdx: 29501: Stale snapshot for com.google.android.gms.trustlet_onbody(change count changed - expected 1  but was 0)
+12-20 21:29:01.065 E/bwfc    ( 5291): 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-20 21:29:01.065 E/bwfc    ( 5291): 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:29:01.065 E/bwfc    ( 5291): 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-20 21:29:01.065 E/bwfc    ( 5291): 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:29:01.065 E/bwfc    ( 5291): 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-20 21:29:01.065 E/bwfc    ( 5291): 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-20 21:29:01.065 E/bwfc    ( 5291): 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:29:01.065 E/bwfc    ( 5291): 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-20 21:29:01.065 E/bwfc    ( 5291): 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-20 21:29:01.065 E/bwfc    ( 5291): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 21:29:01.065 E/bwfc    ( 5291): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 21:29:01.065 E/bwfc    ( 5291): 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:29:01.065 E/bwfc    ( 5291): 	at java.lang.Thread.run(Thread.java:1012)
+12-20 21:29:01.650 E/ModelDnldProcssHelpr( 1719): pending download info for pending_hotword_model_download_info is null
+12-20 21:29:01.650 E/ModelDnldProcssHelpr( 1719): pending download info for pending_xgoogle_hotword_model_download_info is null
+12-20 21:29:02.439 E/DowngradeHelper( 5332): isModuleDowngradeRequired false
+12-20 21:29:02.845 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-20 21:29:02.845 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-20 21:29:03.185 E/IPCThreadState( 5332): Binder transaction failure: 492272/29189/-22
+12-20 21:29:03.226 E/ChimeraUPLUtils( 5332): Failed to invoke updateComplete: android.os.DeadObjectException
+12-20 21:29:03.797 V/WindowManagerShell(  839): Transition requested: android.os.BinderProxy@860fe53 TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=false baseIntent=Intent { flg=0x10808000 cmp=app.penway/.capture.ScreenWriteActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{app.penway/app.penway.capture.ScreenWriteActivity} numActivities=0 lastActiveTime=105767 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@5fbc390} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-20 21:29:03.804 D/LifecycleMonitor( 4508): Lifecycle status change: app.penway.capture.ScreenWriteActivity@9427d93 in: PAUSED
+12-20 21:29:03.926 I/TestRunner( 4508): finished: t5_screenWrite_drawPenOnly_eraseWithButton_undo_save(app.penway.PenwayE2ETest)
+12-20 21:29:04.164 V/WindowManager(  521): Sent Transition #14 createdAt=12-20 21:29:03.796 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=false baseIntent=Intent { flg=0x10808000 cmp=app.penway/.capture.ScreenWriteActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{app.penway/app.penway.capture.ScreenWriteActivity} numActivities=0 lastActiveTime=105767 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{3497beb Task{f9695ba #9 type=standard A=10192:app.penway.screenwrite}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-20 21:29:04.164 V/WindowManager(  521):     info={id=14 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{7b9106f Task{941d08d #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xbe96e7a sb=Rect(0, 0 - 2560, 1800) eb=Rect(0, 0 - 2560, 1800) d=0},{WCT{RemoteToken{3497beb Task{f9695ba #9 type=standard A=10192:app.penway.screenwrite}}} m=CLOSE f=NONE leash=Surface(name=Task=9)/@0x928322e sb=Rect(0, 0 - 2560, 1800) eb=Rect(0, 0 - 2560, 1800) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{97cff01 token=android.os.Binder@e972ce8})/@0xeddbff sb=Rect(0, 0 - 2560, 1800) eb=Rect(0, 0 - 2560, 1800) d=0}]}
+12-20 21:29:04.284 I/AppsFilter(  521): interaction: PackageSetting{688d5dc app.penway/10192} -> PackageSetting{be89ab2 com.google.android.contacts/10154} BLOCKED
+12-20 21:29:04.284 I/AppsFilter(  521): interaction: PackageSetting{1fc6792 app.penway.test/10193} -> PackageSetting{be89ab2 com.google.android.contacts/10154} BLOCKED
+12-20 21:29:04.665 D/LifecycleMonitor( 4508): Lifecycle status change: app.penway.capture.ScreenWriteActivity@9427d93 in: STOPPED
+12-20 21:29:04.714 I/TestRunner( 4508): started: t6_quickSettingsPathTakesScreenshot(app.penway.PenwayE2ETest)
+12-20 21:29:04.811 D/LifecycleMonitor( 4508): Lifecycle status change: app.penway.capture.ScreenWriteActivity@9427d93 in: DESTROYED
+12-20 21:29:04.814 D/CoreBackPreview(  521): Window{8d4d111 u0 app.penway/app.penway.capture.ScreenWriteActivity}: Setting back callback null
+12-20 21:29:04.854 E/bwel    ( 5291): Phenotype registration failed [CONTEXT service_id=51 ]
+12-20 21:29:04.854 E/bwel    ( 5291): java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-20 21:29:04.854 E/bwel    ( 5291): 	at cfsz.o(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-20 21:29:04.854 E/bwel    ( 5291): 	at bwel.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):12)
+12-20 21:29:04.854 E/bwel    ( 5291): 	at com.google.android.gms.phenotype.sync.HeterodyneSyncTaskChimeraService.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-20 21:29:04.854 E/bwel    ( 5291): 	at com.google.android.gms.phenotype.sync.HeterodyneSyncTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):10)
+12-20 21:29:04.854 E/bwel    ( 5291): 	at avzs.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-20 21:29:04.854 E/bwel    ( 5291): 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-20 21:29:04.854 E/bwel    ( 5291): 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-20 21:29:04.854 E/bwel    ( 5291): 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-20 21:29:04.854 E/bwel    ( 5291): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 21:29:04.854 E/bwel    ( 5291): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 21:29:04.854 E/bwel    ( 5291): 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:29:04.854 E/bwel    ( 5291): 	at java.lang.Thread.run(Thread.java:1012)
+12-20 21:29:04.986 W/InputManager-JNI(  521): Input channel object '8d4d111 app.penway/app.penway.capture.ScreenWriteActivity (client)' was disposed without first being removed with the input manager!
+12-20 21:29:05.093 E/SurfaceSyncGroup(  839): Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[Toast]#10) as ready
+12-20 21:29:05.094 E/SurfaceSyncGroup(  839): Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[Toast]#11) as ready
+12-20 21:29:05.395 E/system_server(  521): No package ID 7f found for resource ID 0x7f080107.
+12-20 21:29:05.395 E/system_server(  521): No package ID 7f found for resource ID 0x7f150560.
+12-20 21:29:06.160 W/NotificationService(  521): Toast already killed. pkg=app.penway token=android.os.BinderProxy@511ab5a
+12-20 21:29:06.999 E/SystemActionPerformer(  521): Invalid action id: 15
+12-20 21:29:09.865 E/bwfc    ( 5291): Phenotype API error. Event # edax@7ae0e037, EventCode: 5 [CONTEXT service_id=51 ]
+12-20 21:29:09.865 E/bwfc    ( 5291): bwdx: 29501: Stale snapshot for com.google.android.gms.tron.metrics(change count changed - expected 2  but was 0)
+12-20 21:29:09.865 E/bwfc    ( 5291): 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-20 21:29:09.865 E/bwfc    ( 5291): 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:29:09.865 E/bwfc    ( 5291): 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-20 21:29:09.865 E/bwfc    ( 5291): 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:29:09.865 E/bwfc    ( 5291): 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-20 21:29:09.865 E/bwfc    ( 5291): 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-20 21:29:09.865 E/bwfc    ( 5291): 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:29:09.865 E/bwfc    ( 5291): 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-20 21:29:09.865 E/bwfc    ( 5291): 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-20 21:29:09.865 E/bwfc    ( 5291): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 21:29:09.865 E/bwfc    ( 5291): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 21:29:09.865 E/bwfc    ( 5291): 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:29:09.865 E/bwfc    ( 5291): 	at java.lang.Thread.run(Thread.java:1012)
+12-20 21:29:09.893 E/PhenotypeRegOp( 5332): Attempting to overwrite config package for com.google.android.gms.games [CONTEXT service_id=231 ]
+12-20 21:29:09.894 E/PhenotypeRegOp( 5332): Attempting to overwrite config package for com.google.android.gms.maps#com.google.android.gms [CONTEXT service_id=231 ]
+12-20 21:29:09.895 E/PhenotypeRegOp( 5332): Attempting to overwrite config package for com.google.android.gms.cast [CONTEXT service_id=231 ]
+12-20 21:29:09.896 E/PhenotypeRegOp( 5332): Attempting to overwrite config package for com.google.android.gms.mobile_data_plan [CONTEXT service_id=231 ]
+12-20 21:29:09.898 E/PhenotypeRegOp( 5332): Attempting to overwrite config package for com.google.android.gms.udc [CONTEXT service_id=231 ]
+12-20 21:29:10.129 E/RecoverySnapshotStorage(  521): Error reading snapshot for 10131 from disk
+12-20 21:29:10.129 E/RecoverySnapshotStorage(  521): java.io.FileNotFoundException: /data/system/recoverablekeystore/snapshots/10131.xml: open failed: ENOENT (No such file or directory)
+12-20 21:29:10.129 E/RecoverySnapshotStorage(  521): 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-20 21:29:10.129 E/RecoverySnapshotStorage(  521): 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+12-20 21:29:10.129 E/RecoverySnapshotStorage(  521): 	at com.android.server.locksettings.recoverablekeystore.storage.RecoverySnapshotStorage.readFromDisk(RecoverySnapshotStorage.java:152)
+12-20 21:29:10.129 E/RecoverySnapshotStorage(  521): 	at com.android.server.locksettings.recoverablekeystore.storage.RecoverySnapshotStorage.get(RecoverySnapshotStorage.java:104)
+12-20 21:29:10.129 E/RecoverySnapshotStorage(  521): 	at com.android.server.locksettings.recoverablekeystore.RecoverableKeyStoreManager.getKeyChainSnapshot(RecoverableKeyStoreManager.java:369)
+12-20 21:29:10.129 E/RecoverySnapshotStorage(  521): 	at com.android.server.locksettings.LockSettingsService.getKeyChainSnapshot(LockSettingsService.java:2494)
+12-20 21:29:10.129 E/RecoverySnapshotStorage(  521): 	at com.android.internal.widget.ILockSettings$Stub.onTransact(ILockSettings.java:838)
+12-20 21:29:10.129 E/RecoverySnapshotStorage(  521): 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-20 21:29:10.129 E/RecoverySnapshotStorage(  521): 	at android.os.Binder.execTransact(Binder.java:1275)
+12-20 21:29:10.129 E/RecoverySnapshotStorage(  521): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-20 21:29:10.129 E/RecoverySnapshotStorage(  521): 	at libcore.io.Linux.open(Native Method)
+12-20 21:29:10.129 E/RecoverySnapshotStorage(  521): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-20 21:29:10.129 E/RecoverySnapshotStorage(  521): 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-20 21:29:10.129 E/RecoverySnapshotStorage(  521): 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-20 21:29:10.129 E/RecoverySnapshotStorage(  521): 	... 8 more
+12-20 21:29:10.133 E/keystore2(  159): system/security/keystore2/src/error.rs:180 - system/security/keystore2/src/security_level.rs:684
+12-20 21:29:10.133 E/keystore2(  159): 
+12-20 21:29:10.133 E/keystore2(  159): Caused by:
+12-20 21:29:10.133 E/keystore2(  159):     0: system/security/keystore2/src/security_level.rs:199
+12-20 21:29:10.133 E/keystore2(  159):     1: system/security/keystore2/src/security_level.rs:176: Failed to handle super encryption.
+12-20 21:29:10.133 E/keystore2(  159):     2: system/security/keystore2/src/super_key.rs:762: User ECDH key missing.
+12-20 21:29:10.133 E/keystore2(  159):     3: Error::Rc(r#SYSTEM_ERROR)
+12-20 21:29:10.166 E/dlpn    ( 5291): RuntimeException while executing runnable dlqc{qze@18ce696} with executor MoreExecutors.directExecutor()
+12-20 21:29:10.166 E/dlpn    ( 5291): java.lang.NullPointerException: Attempt to get length of null array
+12-20 21:29:10.166 E/dlpn    ( 5291): 	at android.util.Base64.encode(Base64.java:496)
+12-20 21:29:10.166 E/dlpn    ( 5291): 	at android.util.Base64.encodeToString(Base64.java:458)
+12-20 21:29:10.166 E/dlpn    ( 5291): 	at com.google.android.gms.auth.proximity.RemoteDevice.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:29:10.166 E/dlpn    ( 5291): 	at qze.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:29:10.166 E/dlpn    ( 5291): 	at dlqc.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-20 21:29:10.166 E/dlpn    ( 5291): 	at dlpk.execute(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:29:10.166 E/dlpn    ( 5291): 	at dlpn.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-20 21:29:10.166 E/dlpn    ( 5291): 	at dlpn.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-20 21:29:10.166 E/dlpn    ( 5291): 	at acei.done(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:29:10.166 E/dlpn    ( 5291): 	at java.util.concurrent.FutureTask.finishCompletion(FutureTask.java:381)
+12-20 21:29:10.166 E/dlpn    ( 5291): 	at java.util.concurrent.FutureTask.set(FutureTask.java:232)
+12-20 21:29:10.166 E/dlpn    ( 5291): 	at java.util.concurrent.FutureTask.run(FutureTask.java:272)
+12-20 21:29:10.166 E/dlpn    ( 5291): 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-20 21:29:10.166 E/dlpn    ( 5291): 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-20 21:29:10.166 E/dlpn    ( 5291): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 21:29:10.166 E/dlpn    ( 5291): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 21:29:10.166 E/dlpn    ( 5291): 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:29:10.166 E/dlpn    ( 5291): 	at java.lang.Thread.run(Thread.java:1012)
+12-20 21:29:10.300 E/IPCThreadState( 5332): Binder transaction failure: 518292/29201/-28
+12-20 21:29:10.301 E/JavaBinder( 5332): !!! FAILED BINDER TRANSACTION !!!  (parcel size = 1056768)
+12-20 21:29:10.943 I/TestRunner( 4508): finished: t6_quickSettingsPathTakesScreenshot(app.penway.PenwayE2ETest)
+12-20 21:29:10.945 I/TestRunner( 4508): started: t7_settingsApplyLive_leftDock_toggle(app.penway.PenwayE2ETest)
+12-20 21:29:11.157 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-20 21:29:11.172 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-20 21:29:12.086 E/bwfc    ( 5291): Phenotype API error. Event # edax@caa23331, EventCode: 5 [CONTEXT service_id=51 ]
+12-20 21:29:12.086 E/bwfc    ( 5291): bwdx: 29501: Stale snapshot for com.google.android.gms.tron.metrics(change count changed - expected 2  but was 0)
+12-20 21:29:12.086 E/bwfc    ( 5291): 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-20 21:29:12.086 E/bwfc    ( 5291): 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:29:12.086 E/bwfc    ( 5291): 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-20 21:29:12.086 E/bwfc    ( 5291): 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:29:12.086 E/bwfc    ( 5291): 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-20 21:29:12.086 E/bwfc    ( 5291): 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-20 21:29:12.086 E/bwfc    ( 5291): 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:29:12.086 E/bwfc    ( 5291): 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-20 21:29:12.086 E/bwfc    ( 5291): 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-20 21:29:12.086 E/bwfc    ( 5291): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 21:29:12.086 E/bwfc    ( 5291): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 21:29:12.086 E/bwfc    ( 5291): 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:29:12.086 E/bwfc    ( 5291): 	at java.lang.Thread.run(Thread.java:1012)
+12-20 21:29:12.307 E/PhenotypeFlagCommitter( 5332): Retrieving snapshot for com.google.android.gms.playlog.uploader failed
+12-20 21:29:12.307 E/PhenotypeFlagCommitter( 5332): java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-20 21:29:12.307 E/PhenotypeFlagCommitter( 5332): 	at cfsz.o(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-20 21:29:12.307 E/PhenotypeFlagCommitter( 5332): 	at bwch.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:29:12.307 E/PhenotypeFlagCommitter( 5332): 	at bwch.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:29:12.307 E/PhenotypeFlagCommitter( 5332): 	at bwch.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:29:12.307 E/PhenotypeFlagCommitter( 5332): 	at com.google.android.gms.clearcut.init.ClearcutInitChimeraIntentService.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-20 21:29:12.307 E/PhenotypeFlagCommitter( 5332): 	at zdm.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:29:12.307 E/PhenotypeFlagCommitter( 5332): 	at com.google.android.gms.clearcut.init.DefaultPriorityClearcutInitChimeraIntentService.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:29:12.307 E/PhenotypeFlagCommitter( 5332): 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:29:12.307 E/PhenotypeFlagCommitter( 5332): 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-20 21:29:12.307 E/PhenotypeFlagCommitter( 5332): 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-20 21:29:12.307 E/PhenotypeFlagCommitter( 5332): 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-20 21:29:12.307 E/PhenotypeFlagCommitter( 5332): 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:29:12.307 E/PhenotypeFlagCommitter( 5332): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 21:29:12.307 E/PhenotypeFlagCommitter( 5332): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 21:29:12.307 E/PhenotypeFlagCommitter( 5332): 	at java.lang.Thread.run(Thread.java:1012)
+12-20 21:29:12.492 E/Pay     ( 5332): [Migration operation] Active tapandpay account not found! [CONTEXT service_id=198 ]
+12-20 21:29:12.788 E/Pay     ( 5332): [SeTosMigration] payCapabilities gating flag: enabled [CONTEXT service_id=198 ]
+12-20 21:29:12.789 E/Pay     ( 5332): [SeTosMigration] payCapabilities RoW use_wallet: true, use_wallet_jp: false [CONTEXT service_id=198 ]
+12-20 21:29:12.919 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-20 21:29:12.920 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-20 21:29:13.955 I/AppsFilter(  521): interaction: PackageSetting{688d5dc app.penway/10192} -> PackageSetting{332b864 com.google.android.contacts/10154} BLOCKED
+12-20 21:29:13.955 I/AppsFilter(  521): interaction: PackageSetting{1fc6792 app.penway.test/10193} -> PackageSetting{332b864 com.google.android.contacts/10154} BLOCKED
+12-20 21:29:14.009 E/system_server(  521): No package ID 7f found for resource ID 0x7f080107.
+12-20 21:29:14.009 E/system_server(  521): No package ID 7f found for resource ID 0x7f150560.
+12-20 21:29:15.569 I/TestRunner( 4508): finished: t7_settingsApplyLive_leftDock_toggle(app.penway.PenwayE2ETest)
+12-20 21:29:15.572 I/TestRunner( 4508): started: t8_backActionFromMenu(app.penway.PenwayE2ETest)
+12-20 21:29:17.276 V/SplashScreenExceptionList(  521): SplashScreen checking exception for package app.penway (target sdk:35) -> false
+12-20 21:29:17.294 V/WindowManagerShell(  839): Transition requested: android.os.BinderProxy@b836ecc TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=10 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=app.penway/.ui.MainActivity } baseActivity=ComponentInfo{app.penway/app.penway.ui.MainActivity} topActivity=ComponentInfo{app.penway/app.penway.ui.MainActivity} origActivity=null realActivity=ComponentInfo{app.penway/app.penway.ui.MainActivity} numActivities=1 lastActiveTime=137048 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@808515} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{283402a app.penway.ui.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-20 21:29:17.295 I/ActivityTaskManager(  521): START u0 {flg=0x10000000 cmp=app.penway/.ui.MainActivity} with LAUNCH_SINGLE_TASK from uid 10192 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-20 21:29:17.318 D/CoreBackPreview(  521): Window{4ab1401 u0 Splash Screen app.penway}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b270894, mPriority=0, mIsAnimationCallback=false}
+12-20 21:29:17.442 V/WindowManager(  521): Sent Transition #18 createdAt=12-20 21:29:17.259 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=10 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=app.penway/.ui.MainActivity } baseActivity=ComponentInfo{app.penway/app.penway.ui.MainActivity} topActivity=ComponentInfo{app.penway/app.penway.ui.MainActivity} origActivity=null realActivity=ComponentInfo{app.penway/app.penway.ui.MainActivity} numActivities=1 lastActiveTime=137048 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{cb61a00 Task{74192da #10 type=standard A=10192:app.penway}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{1754239 app.penway.ui.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-20 21:29:17.445 V/WindowManager(  521):     info={id=18 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{cb61a00 Task{74192da #10 type=standard A=10192:app.penway}}} m=OPEN f=NONE leash=Surface(name=Task=10)/@0x7afa332 sb=Rect(0, 0 - 2560, 1800) eb=Rect(0, 0 - 2560, 1800) d=0},{WCT{RemoteToken{7b9106f Task{941d08d #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xbe96e7a sb=Rect(0, 0 - 2560, 1800) eb=Rect(0, 0 - 2560, 1800) d=0}]}
+12-20 21:29:17.497 D/LifecycleMonitor( 4508): Lifecycle status change: app.penway.ui.MainActivity@a30d7f5 in: PRE_ON_CREATE
+12-20 21:29:17.527 D/LifecycleMonitor( 4508): Lifecycle status change: app.penway.ui.MainActivity@a30d7f5 in: CREATED
+12-20 21:29:17.529 D/LifecycleMonitor( 4508): Lifecycle status change: app.penway.ui.MainActivity@a30d7f5 in: STARTED
+12-20 21:29:17.533 D/LifecycleMonitor( 4508): Lifecycle status change: app.penway.ui.MainActivity@a30d7f5 in: RESUMED
+12-20 21:29:17.775 D/CoreBackPreview(  521): Window{aa9e4fb u0 app.penway/app.penway.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c27d5d7, mPriority=0, mIsAnimationCallback=false}
+12-20 21:29:18.167 W/ziparchive(  521): Unable to open '/data/app/~~HKRocRVbY0SVgxvSQcAjFg==/app.penway-OkdqLaUbcIJfbsubUZCCGg==/base.dm': No such file or directory
+12-20 21:29:18.167 I/ActivityTaskManager(  521): Displayed app.penway/.ui.MainActivity for user 0: +902ms
+12-20 21:29:18.189 D/CoreBackPreview(  521): Window{4ab1401 u0 Splash Screen app.penway EXITING}: Setting back callback null
+12-20 21:29:18.190 W/InputManager-JNI(  521): Input channel object '4ab1401 Splash Screen app.penway (client)' was disposed without first being removed with the input manager!
+12-20 21:29:18.471 I/ImeTracker(  521): app.penway:dcab9f42: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-20 21:29:18.471 I/ImeTracker(  521): app.penway:dcab9f42: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-20 21:29:18.476 I/GoogleInputMethodService( 1538): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.penway fieldId=0 fieldName=null extras=null}, false)
+12-20 21:29:19.214 E/bwfc    ( 5291): Phenotype API error. Event # edax@ef783ffb, EventCode: 5 [CONTEXT service_id=51 ]
+12-20 21:29:19.214 E/bwfc    ( 5291): bwdx: 29501: Stale snapshot for com.google.android.libraries.consentverifier#com.google.android.gms(change count changed - expected 1  but was 0)
+12-20 21:29:19.214 E/bwfc    ( 5291): 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-20 21:29:19.214 E/bwfc    ( 5291): 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:29:19.214 E/bwfc    ( 5291): 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-20 21:29:19.214 E/bwfc    ( 5291): 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:29:19.214 E/bwfc    ( 5291): 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-20 21:29:19.214 E/bwfc    ( 5291): 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-20 21:29:19.214 E/bwfc    ( 5291): 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:29:19.214 E/bwfc    ( 5291): 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-20 21:29:19.214 E/bwfc    ( 5291): 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-20 21:29:19.214 E/bwfc    ( 5291): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 21:29:19.214 E/bwfc    ( 5291): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 21:29:19.214 E/bwfc    ( 5291): 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:29:19.214 E/bwfc    ( 5291): 	at java.lang.Thread.run(Thread.java:1012)
+12-20 21:29:19.439 V/WindowManagerShell(  839): Transition requested: android.os.BinderProxy@40a6656 TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=10 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=app.penway/.ui.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{app.penway/app.penway.ui.MainActivity} numActivities=0 lastActiveTime=137074 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@1ff6d7} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-20 21:29:19.441 D/LifecycleMonitor( 4508): Lifecycle status change: app.penway.ui.MainActivity@a30d7f5 in: PAUSED
+12-20 21:29:19.571 I/TestRunner( 4508): finished: t8_backActionFromMenu(app.penway.PenwayE2ETest)
+12-20 21:29:19.885 V/WindowManager(  521): Sent Transition #19 createdAt=12-20 21:29:19.438 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=10 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=app.penway/.ui.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{app.penway/app.penway.ui.MainActivity} numActivities=0 lastActiveTime=137074 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{cb61a00 Task{74192da #10 type=standard A=10192:app.penway}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-20 21:29:19.896 V/WindowManager(  521):     info={id=19 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{7b9106f Task{941d08d #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xbe96e7a sb=Rect(0, 0 - 2560, 1800) eb=Rect(0, 0 - 2560, 1800) d=0},{WCT{RemoteToken{cb61a00 Task{74192da #10 type=standard A=10192:app.penway}}} m=CLOSE f=NONE leash=Surface(name=Task=10)/@0x7afa332 sb=Rect(0, 0 - 2560, 1800) eb=Rect(0, 0 - 2560, 1800) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{97cff01 token=android.os.Binder@e972ce8})/@0xeddbff sb=Rect(0, 0 - 2560, 1800) eb=Rect(0, 0 - 2560, 1800) d=0}]}
+12-20 21:29:20.136 D/LifecycleMonitor( 4508): Lifecycle status change: app.penway.ui.MainActivity@a30d7f5 in: STOPPED
+12-20 21:29:20.173 D/LifecycleMonitor( 4508): Lifecycle status change: app.penway.ui.MainActivity@a30d7f5 in: DESTROYED
+12-20 21:29:20.174 D/CoreBackPreview(  521): Window{aa9e4fb u0 app.penway/app.penway.ui.MainActivity}: Setting back callback null
+12-20 21:29:20.176 I/TestRunner( 4508): run finished: 8 tests, 0 failed, 0 ignored
+12-20 21:29:20.199 W/InputManager-JNI(  521): Input channel object 'aa9e4fb app.penway/app.penway.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+12-20 21:29:20.438 I/ActivityManager(  521): Force stopping app.penway appid=10192 user=0: finished inst
+12-20 21:29:20.442 E/ActivityManager(  521): Unable to freeze binder for 4508: -11
+12-20 21:29:20.463 I/AndroidRuntime( 4493): VM exiting with result code 0.
+12-20 21:29:20.464 I/ActivityManager(  521): Killing 4508:app.penway/u0a192 (adj 0): stop app.penway due to finished inst
+12-20 21:29:20.621 V/ActivityManager(  521): Got obituary of 4508:app.penway
+12-20 21:29:20.695 E/BpTransactionCompletedListener(  403): Failed to transact (-32)
+12-20 21:29:20.764 E/constellation( 5332): [api_verify_phone_operation] Failed to generate Client Signature
+12-20 21:29:20.764 E/constellation( 5332): acwp: Stored private key deleted
+12-20 21:29:20.764 E/constellation( 5332): 	at acos.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-20 21:29:20.764 E/constellation( 5332): 	at acos.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-20 21:29:20.764 E/constellation( 5332): 	at acoa.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+12-20 21:29:20.764 E/constellation( 5332): 	at acoa.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):12)
+12-20 21:29:20.764 E/constellation( 5332): 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-20 21:29:20.764 E/constellation( 5332): 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-20 21:29:20.764 E/constellation( 5332): 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-20 21:29:20.764 E/constellation( 5332): 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-20 21:29:20.764 E/constellation( 5332): 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-20 21:29:20.764 E/constellation( 5332): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 21:29:20.764 E/constellation( 5332): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 21:29:20.764 E/constellation( 5332): 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-20 21:29:20.764 E/constellation( 5332): 	at java.lang.Thread.run(Thread.java:1012)
+12-20 21:29:21.115 E/TaskPersister(  521): File error accessing recents directory (directory doesn't exist?).
+12-20 21:29:21.500 I/ActivityManager(  521): Force stopping app.penway appid=10192 user=-1: deletePackageX
+12-20 21:29:21.500 E/libprocessgroup(  521): No such cgroup attribute: /sys/fs/cgroup/uid_4294877488/cgroup.freeze
+12-20 21:29:21.502 E/libprocessgroup(  521): No such cgroup attribute: /sys/fs/cgroup/uid_4294877488/cgroup.freeze
+12-20 21:29:21.556 I/PermissionManager(  521): Removing permission app.penway.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION that used to be declared by app.penway
+12-20 21:29:21.600 E/TaskPersister(  521): File error accessing recents directory (directory doesn't exist?).
+12-20 21:29:21.602 I/ActivityManager(  521): Force stopping app.penway appid=10192 user=0: pkg removed
+12-20 21:29:21.656 E/TaskPersister(  521): File error accessing recents directory (directory doesn't exist?).
+12-20 21:29:21.662 D/CarrierSvcBindHelper( 1057): onPackageRemoved: app.penway
+12-20 21:29:21.697 I/ActivityManager(  521): Force stopping app.penway.test appid=10193 user=-1: deletePackageX
+12-20 21:29:21.698 E/libprocessgroup(  521): No such cgroup attribute: /sys/fs/cgroup/uid_4294877489/cgroup.freeze
+12-20 21:29:21.703 E/libprocessgroup(  521): No such cgroup attribute: /sys/fs/cgroup/uid_4294877489/cgroup.freeze
+12-20 21:29:21.753 E/native  ( 1608): E0000 00:00:1797802161.750306    1634 mmap.cc:233] Error during Unmap / munmap: Invalid argument
+12-20 21:29:21.805 D/MediaProvider( 1618): Deleted 1 Android/media items belonging to app.penway on /data/user/0/com.google.android.providers.media.module/databases/external.db
+12-20 21:29:21.808 I/RollbackManager(  521): broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=app.penway
+12-20 21:29:21.809 V/StorageManagerService(  521): Package app.penway does not have legacy storage
+12-20 21:29:21.810 E/TaskPersister(  521): File error accessing recents directory (directory doesn't exist?).
+12-20 21:29:21.812 W/WifiService(  521): Couldn't get PackageInfo for package:app.penway
+12-20 21:29:21.812 D/WifiService(  521): Remove settings for package:app.penway
+12-20 21:29:21.813 D/WifiConfigManager(  521): Remove all networks for app ApplicationInfo{8b7063e app.penway}
+12-20 21:29:21.814 E/AppOps  (  521): attributionTag VCN not declared in manifest of android
+12-20 21:29:21.825 I/PasspointManager(  521): No app ops listener found for app.penway
+12-20 21:29:21.826 W/WifiService(  521): Couldn't get PackageInfo for package:app.penway
+12-20 21:29:21.826 D/WifiService(  521): Remove settings for package:app.penway
+12-20 21:29:21.826 D/WifiConfigManager(  521): Remove all networks for app ApplicationInfo{be00b8f app.penway}
+12-20 21:29:21.833 D/MediaProvider( 1618): Orphaned 6 items belonging to app.penway on /data/user/0/com.google.android.providers.media.module/databases/external.db
+12-20 21:29:21.838 I/PasspointManager(  521): No app ops listener found for app.penway
+12-20 21:29:21.843 I/ActivityManager(  521): Force stopping app.penway.test appid=10193 user=0: pkg removed
+12-20 21:29:21.844 E/IPCThreadState( 2356): Binder transaction failure: 560045/29202/0
+12-20 21:29:21.844 E/JavaBinder( 2356): !!! FAILED BINDER TRANSACTION !!!  (parcel size = 332)
+12-20 21:29:21.844 E/libprocessgroup(  521): No such cgroup attribute: /sys/fs/cgroup/uid_10193/cgroup.freeze
+12-20 21:29:21.846 D/MediaGrants( 1618): Removed 0 media_grants for 0 user for app.penway. Reason: Package orphaned
+12-20 21:29:21.847 E/libprocessgroup(  521): No such cgroup attribute: /sys/fs/cgroup/uid_10193/cgroup.freeze
+12-20 21:29:21.856 I/Telecom (  521): CarModeTracker: Package app.penway is not tracked.: SSH.oR@ARo🔒
+12-20 21:29:21.865 E/IPCThreadState(  521): Binder transaction failure: 560234/29202/0
+12-20 21:29:21.869 D/CarrierSvcBindHelper( 1057): onPackageRemoved: app.penway.test
+12-20 21:29:21.899 I/ConditionProviders(  521): Disallowing condition provider app.penway (userSet: true)
+12-20 21:29:21.928 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-20 21:29:21.941 W/WifiService(  521): Couldn't get PackageInfo for package:app.penway.test
+12-20 21:29:21.941 D/WifiService(  521): Remove settings for package:app.penway.test
+12-20 21:29:21.941 D/WifiConfigManager(  521): Remove all networks for app ApplicationInfo{bbdd2e3 app.penway.test}
+12-20 21:29:21.942 I/RollbackManager(  521): broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=app.penway.test
+12-20 21:29:21.942 V/StorageManagerService(  521): Package app.penway.test does not have legacy storage
+12-20 21:29:21.943 D/MediaProvider( 1618): Deleted 0 Android/media items belonging to app.penway.test on /data/user/0/com.google.android.providers.media.module/databases/external.db
+12-20 21:29:21.959 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-20 21:29:21.960 I/ProximityAuth( 5291): [RecentAppsMediator] Package removed: (user=UserHandle{0}) app.penway
+12-20 21:29:21.964 D/MediaGrants( 1618): Removed 0 media_grants for 0 user for app.penway.test. Reason: Package orphaned
+12-20 21:29:21.966 E/AppOps  (  521): attributionTag VCN not declared in manifest of android
+12-20 21:29:21.969 I/Telecom (  521): CarModeTracker: Package app.penway.test is not tracked.: SSH.oR@AR0🔒
+12-20 21:29:21.976 I/ConditionProviders(  521): Disallowing condition provider app.penway.test (userSet: true)
+12-20 21:29:21.977 I/PasspointManager(  521): No app ops listener found for app.penway.test
+12-20 21:29:21.977 W/WifiService(  521): Couldn't get PackageInfo for package:app.penway.test
+12-20 21:29:21.977 D/WifiService(  521): Remove settings for package:app.penway.test
+12-20 21:29:21.977 D/WifiConfigManager(  521): Remove all networks for app ApplicationInfo{e39fbbe app.penway.test}
+12-20 21:29:22.006 I/PasspointManager(  521): No app ops listener found for app.penway.test
+12-20 21:29:22.094 I/BlockstoreStorage( 5332): Clearing all the Blockstore Data for package app.penway [CONTEXT service_id=258 ]
+12-20 21:29:22.114 D/Launcher.Model( 1101): package removed received app.penway
+12-20 21:29:22.114 D/PackageUpdatedTask( 1101): Removing app iconapp.penway
+12-20 21:29:22.121 D/ModelWriter( 1101): removing items from db . Reason: [removed because the corresponding package or component is removed. mOp=3 removedPackages=[app.penway] removedComponents=[]]
+12-20 21:29:22.122 E/externalstorage( 5913): Not starting debugger since process cannot load the jdwp agent.
+12-20 21:29:22.123 I/AiAiEcho( 1608): AppFetcherImplV2 onPackageRemoved app.penway.
+12-20 21:29:22.282 D/PersistedStoragePackageUninstalledReceiver(  840): Received android.intent.action.PACKAGE_FULLY_REMOVED for app.penway for u0
+12-20 21:29:22.326 I/ProximityAuth( 5291): [RecentAppsMediator] Package removed: (user=UserHandle{0}) app.penway.test
+12-20 21:29:22.392 E/WorkSourceUtil( 5332): Could not find package: app.penway
+12-20 21:29:22.417 I/Icing   ( 5332): doRemovePackageData app.penway
+12-20 21:29:22.553 D/PersistedStoragePackageUninstalledReceiver(  840): Received android.intent.action.PACKAGE_FULLY_REMOVED for app.penway.test for u0
+12-20 21:29:22.612 D/Launcher.Model( 1101): package removed received app.penway.test
+12-20 21:29:22.612 D/PackageUpdatedTask( 1101): Removing app iconapp.penway.test
+12-20 21:29:22.617 D/ModelWriter( 1101): removing items from db . Reason: [removed because the corresponding package or component is removed. mOp=3 removedPackages=[app.penway.test] removedComponents=[]]
+12-20 21:29:22.618 I/AiAiEcho( 1608): AppFetcherImplV2 onPackageRemoved app.penway.test.
+12-20 21:29:22.750 W/SQLiteLog( 5332): (28) double-quoted string literal: "app.penway"
+12-20 21:29:22.813 I/BlockstoreStorage( 5332): Clearing all the Blockstore Data for package app.penway.test [CONTEXT service_id=258 ]
+12-20 21:29:22.831 W/SQLiteLog( 5332): (28) double-quoted string literal: "app.penway.test"
+12-20 21:29:22.843 E/WorkSourceUtil( 5332): Could not find package: app.penway.test
+12-20 21:29:22.847 I/Icing   ( 5332): doRemovePackageData app.penway.test
+12-20 21:29:22.894 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-20 21:29:22.897 E/RoleControllerServiceImpl(  840): Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-20 21:29:23.013 W/AppInfoHelper( 1553): <DWB> Application not found: app.penway.test
+12-20 21:29:23.013 W/AppInfoHelper( 1553): android.content.pm.PackageManager$NameNotFoundException: app.penway.test
