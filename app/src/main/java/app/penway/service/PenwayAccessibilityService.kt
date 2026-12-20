@@ -7,6 +7,7 @@ import android.content.Intent
 import android.content.SharedPreferences
 import android.content.res.Configuration
 import android.graphics.Bitmap
+import android.graphics.PointF
 import android.net.Uri
 import android.os.Build
 import android.os.Handler
@@ -99,6 +100,23 @@ class PenwayAccessibilityService : AccessibilityService(), SharedPreferences.OnS
 
     override fun onSharedPreferenceChanged(sharedPreferences: SharedPreferences?, key: String?) {
         syncDock()
+    }
+
+    // ---------------------------------------------------------------- state (read by the UI and the device tests)
+
+    val isDockShowing: Boolean get() = dock != null
+    val isMenuShowing: Boolean get() = menu != null
+    val isPreviewShowing: Boolean get() = preview != null
+
+    /** Screen position of a radial-menu item while the menu is open. */
+    fun menuItemOnScreen(action: PenAction): PointF? = menu?.itemOnScreen(action)
+
+    fun dismissMenu() {
+        menu?.dismiss()
+    }
+
+    fun dismissPreview() {
+        preview?.dismiss()
     }
 
     // ---------------------------------------------------------------- dock & menu

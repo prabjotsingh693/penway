@@ -26,29 +26,51 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v4
 
-      # Until a real release key is added as secrets, every build is signed with the same
-      # cached debug key, so new APKs install over old ones without uninstalling.
-      - name: Cache signing key
+      # Signing. With the PENWAY_* secrets set, the real key is used. Otherwise CI makes its own key once
+      # and keeps it in the Actions cache, so every APK has the same signature and installs over the last.
+      - name: Restore CI signing key
+        id: cikey
         uses: actions/cache@v4
         with:
-          path: ~/.android/debug.keystore
-          key: penway-debug-keystore-v1
+          path: ~/.penway-ci/ci.jks
+          key: penway-ci-signing-key-v1
 
-      - name: Decode release keystore (if configured)
+      - name: Create CI signing key (first run only)
+        if: steps.cikey.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p ~/.penway-ci
+          keytool -genkeypair -noprompt -keystore ~/.penway-ci/ci.jks \
+            -storepass penway-ci -keypass penway-ci -alias penway \
+            -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Penway CI, O=Penway"
+
+      - name: Choose signing key
         env:
           KEYSTORE_B64: ${{ secrets.PENWAY_KEYSTORE_B64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.PENWAY_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.PENWAY_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.PENWAY_KEY_PASSWORD }}
         run: |
           if [ -n "$KEYSTORE_B64" ]; then
             echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/penway.jks"
-            echo "PENWAY_KEYSTORE_FILE=$RUNNER_TEMP/penway.jks" >> "$GITHUB_ENV"
+            {
+              echo "PENWAY_KEYSTORE_FILE=$RUNNER_TEMP/penway.jks"
+              echo "PENWAY_KEYSTORE_PASSWORD=$KEYSTORE_PASSWORD"
+              echo "PENWAY_KEY_ALIAS=$KEY_ALIAS"
+              echo "PENWAY_KEY_PASSWORD=$KEY_PASSWORD"
+            } >> "$GITHUB_ENV"
+            echo "Signing with the release key from secrets"
+          else
+            {
+              echo "PENWAY_KEYSTORE_FILE=$HOME/.penway-ci/ci.jks"
+              echo "PENWAY_KEYSTORE_PASSWORD=penway-ci"
+              echo "PENWAY_KEY_ALIAS=penway"
+              echo "PENWAY_KEY_PASSWORD=penway-ci"
+            } >> "$GITHUB_ENV"
+            echo "Signing with the cached CI key"
           fi
 
       - name: Build release APK
         id: build
-        env:
-          PENWAY_KEYSTORE_PASSWORD: ${{ secrets.PENWAY_KEYSTORE_PASSWORD }}
-          PENWAY_KEY_ALIAS: ${{ secrets.PENWAY_KEY_ALIAS }}
-          PENWAY_KEY_PASSWORD: ${{ secrets.PENWAY_KEY_PASSWORD }}
         run: |
           set -o pipefail
           chmod +x gradlew
@@ -90,7 +112,7 @@ jobs:
             echo "result=${{ steps.build.outcome }}"
           } > "$OUT/status.txt"
           if [ -f build.log ]; then
-            grep -E "^e: |error:|ERROR:|What went wrong|FAILURE|Exception" -A4 build.log | head -300 > "$OUT/errors.txt" || true
+            grep -E "^e: |^w: |error:|ERROR:|What went wrong|FAILURE|Exception" -A4 build.log | head -300 > "$OUT/errors.txt" || true
             tail -200 build.log > "$OUT/tail.txt"
           fi
           cd "$OUT"
@@ -98,3 +120,61 @@ jobs:
           git add .
           git -c user.name="penway-ci" -c user.email="ci@penway.local" commit -qm "CI run $GITHUB_RUN_NUMBER: ${{ steps.build.outcome }}"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" ci-status
+
+  # Runs the end-to-end suite on an Android 14 tablet emulator with injected S Pen input.
+  device-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Build app and test APKs
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon assembleDebug assembleDebugAndroidTest
+
+      - name: Run end-to-end tests on emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_c
+          ram-size: 4096M
+          disk-size: 6000M
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: bash scripts/e2e.sh
+
+      - name: Publish results to ci-e2e branch
+        if: always()
+        run: |
+          mkdir -p e2e-out
+          {
+            echo "sha=$GITHUB_SHA"
+            echo "run=$GITHUB_RUN_NUMBER"
+            echo "exit=$(cat e2e-out/exit-code 2>/dev/null || echo missing)"
+          } > e2e-out/status.txt
+          if [ -f e2e-out/gradle.log ]; then tail -250 e2e-out/gradle.log > e2e-out/gradle-tail.txt; rm e2e-out/gradle.log; fi
+          cd e2e-out
+          git init -q -b ci-e2e
+          git add .
+          git -c user.name="penway-ci" -c user.email="ci@penway.local" commit -qm "E2E run $GITHUB_RUN_NUMBER"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" ci-e2e
+
+      - name: Fail if tests failed
+        if: always()
+        run: test "$(cat e2e-out/exit-code 2>/dev/null)" = "0"

@@ -46,6 +46,8 @@ class RadialMenuOverlay(
         view.postDelayed(idleTimeout, 8000)
     }
 
+    fun itemOnScreen(action: PenAction): PointF? = view.itemOnScreen(action)
+
     fun dismiss(picked: PenAction? = null) {
         if (!showing) return
         showing = false
@@ -93,6 +95,14 @@ private class RadialMenuView(
         isFakeBoldText = true
     }
     private val labelRect = RectF()
+
+    fun itemOnScreen(action: PenAction): PointF? {
+        val i = actions.indexOf(action)
+        if (i < 0 || width == 0) return null
+        val loc = IntArray(2)
+        getLocationOnScreen(loc)
+        return PointF(centers[i].x + loc[0], centers[i].y + loc[1])
+    }
 
     override fun onAttachedToWindow() {
         super.onAttachedToWindow()

@@ -61,6 +61,7 @@ class InkView(context: Context) : View(context) {
     val canUndo get() = undoStack.isNotEmpty()
     val canRedo get() = redoStack.isNotEmpty()
     val isEmpty get() = strokes.isEmpty()
+    val strokeCount get() = strokes.size
 
     private val density = resources.displayMetrics.density
     private var image: Bitmap? = null
